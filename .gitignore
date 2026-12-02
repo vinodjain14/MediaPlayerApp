@@ -1,0 +1,10 @@
+build/
+
+*.gcda
+*.gcno
+*.gcov
+*.info
+*.zip
+
+.vscode/
+.idea/
